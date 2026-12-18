@@ -1,16 +1,21 @@
-## Hi there 👋
+# MD Modassir Akhtar
 
-<!--
-**kritishik75-commits/kritishik75-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Website Designer & Front-End Developer | UGC & Thumbnail Designer | UI/UX, Social Media & Digital Design
+Darbhanga, Bihar, India
 
-Here are some ideas to get you started:
+I build practical websites, Android apps, YouTube creator tools, thumbnails and digital products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- HTML, CSS, JavaScript, Java (Android), Python
+- UI/UX, responsive web design, social media design
+- YouTube thumbnails, UGC content, digital products
+
+## Projects
+- Velora Tasks — offline Android to-do app (Velora Play Labs)
+- Creator Content Skill Kit — original checklists/templates for creators
+- Food Delivery Website — responsive front-end demo
+
+## Links
+- LinkedIn: https://www.linkedin.com/in/modassir-akhtar-2021a62b6/
+- Blogger: https://astragpt6.blogspot.com/
+- Gumroad: https://kritishik.gumroad.com
